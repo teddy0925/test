@@ -1,0 +1,2 @@
+name-teddy
+role-full stack dveeloper
